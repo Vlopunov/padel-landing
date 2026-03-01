@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://padelgo.by/sitemap.xml
+
+Host: padelgo.by

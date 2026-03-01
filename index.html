@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO: Primary -->
+  <title>Padel GO — падел в Беларуси | Матчи, турниры, рейтинг</title>
+  <meta name="description" content="Padel GO — платформа для падел-игроков Беларуси. Находи партнёров, играй матчи, участвуй в турнирах Americano и Mexicano, следи за Elo-рейтингом. Минск, Брест, Гродно. Бесплатно в Telegram.">
+  <meta name="keywords" content="падел, padel, падел Беларусь, падел Минск, падел Брест, падел Гродно, padel Belarus, padel Minsk, турниры падел, americano padel, mexicano padel, рейтинг падел, найти партнёра падел, падел площадки, Padel GO, PadelGo">
+  <meta name="author" content="Padel GO">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://padelgo.by/">
+
+  <!-- SEO: Yandex -->
+  <meta name="yandex-verification" content="">
+  <meta name="geo.region" content="BY">
+  <meta name="geo.placename" content="Minsk">
+  <meta name="geo.position" content="53.9;27.5667">
+  <meta name="ICBM" content="53.9, 27.5667">
+
+  <!-- SEO: Google -->
+  <meta name="google-site-verification" content="">
+  <meta name="google" content="notranslate">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Padel GO — падел в Беларуси | Матчи, турниры, рейтинг">
+  <meta property="og:description" content="Находи игроков, играй матчи, участвуй в турнирах — прямо из Telegram. Бесплатная платформа для падел-сообщества Беларуси.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://padelgo.by/">
+  <meta property="og:image" content="https://padelgo.by/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ru_BY">
+  <meta property="og:site_name" content="Padel GO">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Padel GO — падел в Беларуси">
+  <meta name="twitter:description" content="Матчи, турниры, Elo-рейтинг — бесплатно в Telegram.">
+  <meta name="twitter:image" content="https://padelgo.by/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="apple-touch-icon" href="logo.png">
+
+  <!-- Structured Data: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsOrganization",
+    "name": "Padel GO",
+    "description": "Платформа для падел-сообщества Беларуси. Матчи, турниры, рейтинг.",
+    "url": "https://padelgo.by",
+    "logo": "https://padelgo.by/logo.png",
+    "sport": "Padel",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Belarus"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "BY",
+      "addressLocality": "Minsk"
+    },
+    "sameAs": [
+      "https://t.me/PadelGoBY_bot",
+      "https://t.me/+BByQAZ7kUmthNjFi"
+    ]
+  }
+  </script>
+
+  <!-- Structured Data: WebApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Padel GO",
+    "description": "Telegram Mini App для поиска матчей, турниров и рейтинга падел-игроков в Беларуси",
+    "url": "https://t.me/PadelGoBY_bot",
+    "applicationCategory": "SportsApplication",
+    "operatingSystem": "Telegram",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "BYN"
+    },
+    "availableLanguage": "ru"
+  }
+  </script>
+
+  <!-- Structured Data: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Что такое падел?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Падел — это ракеточный вид спорта, похожий на теннис, но играется на закрытом корте со стенками. Играют парами (2 на 2), что делает его доступным и социальным."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Как работает рейтинг в Padel GO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Используется система Elo (как в шахматах). Начальный рейтинг — 1500. Побеждаешь сильного соперника — получаешь больше очков. Проигрываешь слабому — теряешь больше. Первые 10 матчей — калибровочные с ускоренным ростом."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Padel GO бесплатный?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Да, Padel GO полностью бесплатный. Оплачиваете только аренду корта напрямую площадке."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Какие города поддерживаются?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Сейчас доступны Минск, Брест и Гродно. Список расширяется."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Как участвовать в турнире?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Откройте раздел Турниры в приложении, выберите подходящий по уровню и дате, и нажмите Зарегистрироваться. Турниры проводятся в форматах Americano и Mexicano."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Нужно скачивать приложение?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Нет. Padel GO работает как Mini App внутри Telegram. Просто откройте бота и нажмите кнопку."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ── Reset ── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #0A0E1A;
+      --bg2: #060911;
+      --card: #131828;
+      --surface: #0F1425;
+      --accent: #00E68A;
+      --accent-dim: #00C074;
+      --accent-glow: rgba(0, 230, 138, 0.12);
+      --purple: #A855F7;
+      --purple-glow: rgba(168, 85, 247, 0.12);
+      --warning: #FFB020;
+      --text: #E8ECF4;
+      --text-dim: #7A8299;
+      --text-muted: #4A5068;
+      --border: #1E2640;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--accent); text-decoration: none; transition: opacity 0.2s; }
+    a:hover { opacity: 0.85; }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── Nav ── */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 16px 0;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+    .nav.scrolled {
+      background: rgba(10, 14, 26, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 var(--border);
+    }
+    .nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .nav-logo img { width: 36px; height: 36px; border-radius: 8px; }
+    .nav-logo span { color: var(--accent); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+    }
+    .nav-links a {
+      color: var(--text-dim);
+      font-size: 14px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--text); opacity: 1; }
+    .nav-cta {
+      padding: 10px 22px;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #000 !important;
+      font-weight: 700;
+      font-size: 14px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 4px 20px var(--accent-glow);
+      opacity: 1;
+    }
+    .nav-burger {
+      display: none;
+      background: none; border: none; cursor: pointer;
+      width: 32px; height: 32px;
+      flex-direction: column; justify-content: center; align-items: center; gap: 5px;
+    }
+    .nav-burger span {
+      display: block; width: 22px; height: 2px; background: var(--text);
+      border-radius: 2px; transition: transform 0.3s, opacity 0.3s;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-burger { display: flex; }
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 100%; left: 0; right: 0;
+        background: rgba(10, 14, 26, 0.97);
+        backdrop-filter: blur(12px);
+        padding: 20px 24px;
+        gap: 16px;
+        border-bottom: 1px solid var(--border);
+      }
+    }
+
+    /* ── Hero ── */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 120px 24px 80px;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -30%; left: 50%;
+      transform: translateX(-50%);
+      width: 800px; height: 800px;
+      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -20%; right: -10%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, var(--purple-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 700px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 18px;
+      border-radius: 100px;
+      background: var(--accent-glow);
+      border: 1px solid rgba(0, 230, 138, 0.2);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 6vw, 60px);
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+    .hero h1 .accent { color: var(--accent); }
+    .hero p {
+      font-size: clamp(16px, 2.5vw, 20px);
+      color: var(--text-dim);
+      max-width: 540px;
+      margin: 0 auto 36px;
+      line-height: 1.7;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 32px;
+      border-radius: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .btn:hover { transform: translateY(-2px); opacity: 1; }
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+      box-shadow: 0 4px 24px var(--accent-glow);
+    }
+    .btn-primary:hover { box-shadow: 0 8px 32px rgba(0, 230, 138, 0.25); }
+    .btn-secondary {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover { border-color: var(--accent); }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 48px;
+      margin-top: 56px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+    .hero-stat {
+      text-align: center;
+    }
+    .hero-stat .num {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--accent);
+    }
+    .hero-stat .label {
+      font-size: 13px;
+      color: var(--text-dim);
+      margin-top: 4px;
+    }
+
+    @media (max-width: 520px) {
+      .hero-stats { gap: 24px; }
+      .hero-stat .num { font-size: 24px; }
+    }
+
+    /* ── Sections common ── */
+    section {
+      padding: 100px 0;
+    }
+    .section-header {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .section-tag {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+    .section-tag.green { background: var(--accent-glow); color: var(--accent); }
+    .section-tag.purple { background: var(--purple-glow); color: var(--purple); }
+    .section-header h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .section-header p {
+      font-size: 17px;
+      color: var(--text-dim);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    /* ── About ── */
+    .about { background: var(--bg2); }
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .about-text h3 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .about-text p {
+      color: var(--text-dim);
+      font-size: 16px;
+      margin-bottom: 14px;
+      line-height: 1.7;
+    }
+    .about-highlights {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .about-card {
+      padding: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .about-card .icon {
+      width: 48px; height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+    }
+    .about-card .icon.green { background: var(--accent-glow); }
+    .about-card .icon.purple { background: var(--purple-glow); }
+    .about-card .icon.gold { background: rgba(255, 215, 0, 0.1); }
+    .about-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+    .about-card p { font-size: 13px; color: var(--text-dim); margin: 0; }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    /* ── Features ── */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .feature-card {
+      padding: 32px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 32px var(--accent-glow);
+    }
+    .feature-icon {
+      width: 56px; height: 56px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      margin-bottom: 20px;
+      background: var(--accent-glow);
+    }
+    .feature-card:nth-child(2) .feature-icon { background: var(--purple-glow); }
+    .feature-card:nth-child(4) .feature-icon { background: rgba(255, 176, 32, 0.1); }
+    .feature-card:nth-child(5) .feature-icon { background: rgba(56, 139, 253, 0.1); }
+    .feature-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .feature-card p {
+      font-size: 14px;
+      color: var(--text-dim);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 900px) {
+      .features-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 520px) {
+      .features-grid { grid-template-columns: 1fr; }
+    }
+
+    /* ── Steps ── */
+    .steps { background: var(--bg2); }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+    .step-card {
+      text-align: center;
+      padding: 40px 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      position: relative;
+    }
+    .step-num {
+      width: 52px; height: 52px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #000;
+      font-size: 22px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+    }
+    .step-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .step-card p {
+      font-size: 14px;
+      color: var(--text-dim);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 700px) {
+      .steps-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+    }
+
+    /* ── FAQ ── */
+    .faq-list {
+      max-width: 700px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: border-color 0.3s;
+    }
+    .faq-item.open { border-color: var(--accent); }
+    .faq-q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 600;
+      gap: 16px;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    .faq-q:hover { color: var(--accent); }
+    .faq-arrow {
+      font-size: 20px;
+      color: var(--text-dim);
+      transition: transform 0.3s;
+      flex-shrink: 0;
+    }
+    .faq-item.open .faq-arrow { transform: rotate(180deg); color: var(--accent); }
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+    }
+    .faq-item.open .faq-a {
+      max-height: 300px;
+      padding: 0 24px 20px;
+    }
+    .faq-a p {
+      font-size: 15px;
+      color: var(--text-dim);
+      line-height: 1.7;
+    }
+
+    /* ── CTA ── */
+    .cta {
+      text-align: center;
+      padding: 100px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, var(--accent-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .cta-content {
+      position: relative;
+      z-index: 1;
+    }
+    .cta h2 {
+      font-size: clamp(28px, 4vw, 42px);
+      font-weight: 800;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+    .cta p {
+      font-size: 18px;
+      color: var(--text-dim);
+      margin-bottom: 36px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* ── Footer ── */
+    .footer {
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+    }
+    .footer .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-dim);
+    }
+    .footer-left img { width: 28px; height: 28px; border-radius: 6px; }
+    .footer-links {
+      display: flex;
+      gap: 24px;
+    }
+    .footer-links a {
+      color: var(--text-dim);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .footer-links a:hover { color: var(--accent); opacity: 1; }
+
+    @media (max-width: 520px) {
+      .footer .container { flex-direction: column; text-align: center; }
+    }
+
+    /* ── Animations ── */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Nav -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <a href="#" class="nav-logo">
+        <img src="logo.png" alt="Padel GO">
+        Padel <span>GO</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">О сервисе</a></li>
+        <li><a href="#features">Функции</a></li>
+        <li><a href="#steps">Как начать</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="https://t.me/PadelGoBY_bot" target="_blank" class="nav-cta">Открыть бот</a></li>
+      </ul>
+      <button class="nav-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span>🎾</span> Telegram Mini App
+      </div>
+      <h1>
+        Играй в падел<br>
+        <span class="accent">вместе с нами</span>
+      </h1>
+      <p>
+        Padel GO — платформа для падел-сообщества Беларуси. Находи игроков, записывайся на матчи, участвуй в турнирах и следи за своим рейтингом.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://t.me/PadelGoBY_bot" target="_blank" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 3L9 13"/><path d="M21 3l-7 18-4-8-8-4 18-7z"/></svg>
+          Открыть в Telegram
+        </a>
+        <a href="#features" class="btn btn-secondary">Узнать больше</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="hero-stat">
+          <div class="num">3</div>
+          <div class="label">города</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">Elo</div>
+          <div class="label">рейтинг</div>
+        </div>
+        <div class="hero-stat">
+          <div class="num">24/7</div>
+          <div class="label">доступ</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h3>Что такое Padel GO?</h3>
+          <p>
+            Padel GO — это Telegram Mini App для падел-игроков Беларуси. Мы объединяем сообщество, помогаем находить партнёров по игре и организуем турниры.
+          </p>
+          <p>
+            Независимо от уровня — новичок или опытный игрок — платформа подберёт тебе подходящих соперников благодаря системе Elo-рейтинга.
+          </p>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="about-card">
+            <div class="icon green">🎯</div>
+            <div>
+              <h4>Подбор по уровню</h4>
+              <p>Elo-рейтинг от 1.0 до 4.0 для честного матчмейкинга</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="icon purple">🏆</div>
+            <div>
+              <h4>Турниры</h4>
+              <p>Americano и Mexicano форматы с live-трансляцией</p>
+            </div>
+          </div>
+          <div class="about-card">
+            <div class="icon gold">⭐</div>
+            <div>
+              <h4>Геймификация</h4>
+              <p>XP-уровни, достижения и награды за активность</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag green">Возможности</div>
+        <h2>Всё для твоей игры</h2>
+        <p>Функции, которые делают падел удобнее и интереснее</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">🎾</div>
+          <h3>Поиск матчей</h3>
+          <p>Находи открытые игры или создавай свои. Указывай площадку, время, уровень — и жди партнёров.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>Elo-рейтинг</h3>
+          <p>Честная система ранжирования. Побеждай сильных — растёшь быстрее. Каждый матч влияет на рейтинг.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏆</div>
+          <h3>Турниры</h3>
+          <p>Americano и Mexicano форматы. Регистрация, сетки, live-результаты и TV-экран для площадки.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏅</div>
+          <h3>Достижения</h3>
+          <p>Зарабатывай XP, открывай уровни от Новичка до Легенды. Коллекционируй награды за активность.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📱</div>
+          <h3>Telegram Mini App</h3>
+          <p>Не нужно скачивать приложение. Играй прямо из Telegram — быстро, удобно, всегда под рукой.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🌍</div>
+          <h3>Города</h3>
+          <p>Минск, Брест, Гродно — и список растёт. Находи площадки и игроков в своём городе.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="steps" id="steps">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag purple">Быстрый старт</div>
+        <h2>Как начать играть</h2>
+        <p>Три простых шага до первого матча</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-num">1</div>
+          <h3>Открой бота</h3>
+          <p>Перейди в <a href="https://t.me/PadelGoBY_bot" target="_blank">@PadelGoBY_bot</a> и нажми «Начать». Mini App откроется прямо в Telegram.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">2</div>
+          <h3>Заполни профиль</h3>
+          <p>Укажи город, уровень, предпочитаемую руку и позицию — это займёт 30 секунд.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">3</div>
+          <h3>Играй!</h3>
+          <p>Найди открытый матч или создай свой. Записывай результаты и расти в рейтинге.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-tag green">Вопросы</div>
+        <h2>Частые вопросы</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Что такое падел?</span>
+            <span class="faq-arrow">&#9662;</span>
+          </div>
+          <div class="faq-a"><p>Падел — это ракеточный вид спорта, похожий на теннис, но играется на закрытом корте со стенками. Играют парами (2 на 2), что делает его доступным и социальным.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Как работает рейтинг?</span>
+            <span class="faq-arrow">&#9662;</span>
+          </div>
+          <div class="faq-a"><p>Используется система Elo (как в шахматах). Начальный рейтинг — 1500. Побеждаешь сильного соперника — получаешь больше очков. Проигрываешь слабому — теряешь больше. Первые 10 матчей — калибровочные с ускоренным ростом.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Это бесплатно?</span>
+            <span class="faq-arrow">&#9662;</span>
+          </div>
+          <div class="faq-a"><p>Да, Padel GO полностью бесплатный. Мы не берём плату за использование платформы. Оплачиваете только аренду корта напрямую площадке.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Какие города поддерживаются?</span>
+            <span class="faq-arrow">&#9662;</span>
+          </div>
+          <div class="faq-a"><p>Сейчас доступны Минск, Брест и Гродно. Мы активно расширяемся — если в вашем городе есть падел-площадки, напишите нам.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Как участвовать в турнире?</span>
+            <span class="faq-arrow">&#9662;</span>
+          </div>
+          <div class="faq-a"><p>Открой раздел «Турниры» в приложении, выбери подходящий по уровню и дате, и нажми «Зарегистрироваться». Турниры проводятся в форматах Americano и Mexicano.</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <div class="faq-q" onclick="toggleFaq(this)">
+            <span>Нужно скачивать приложение?</span>
+            <span class="faq-arrow">&#9662;</span>
+          </div>
+          <div class="faq-a"><p>Нет! Padel GO работает как Mini App внутри Telegram. Просто откройте бота и нажмите кнопку — приложение запустится прямо в мессенджере.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="cta-content reveal">
+      <h2>Готов к игре?</h2>
+      <p>Присоединяйся к падел-сообществу Беларуси прямо сейчас</p>
+      <div class="hero-buttons">
+        <a href="https://t.me/PadelGoBY_bot" target="_blank" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 3L9 13"/><path d="M21 3l-7 18-4-8-8-4 18-7z"/></svg>
+          Открыть в Telegram
+        </a>
+        <a href="https://t.me/+BByQAZ7kUmthNjFi" target="_blank" class="btn btn-secondary">
+          Наш канал
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-left">
+        <img src="logo.png" alt="Padel GO">
+        <span>&copy; 2025 Padel GO</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://t.me/PadelGoBY_bot" target="_blank">Telegram Bot</a>
+        <a href="https://t.me/+BByQAZ7kUmthNjFi" target="_blank">Канал</a>
+        <a href="https://t.me/+8aNdiXqCrWwyMDQy" target="_blank">Чат</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── Nav scroll ──
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // ── Mobile menu ──
+    const burger = document.getElementById('navBurger');
+    const links = document.getElementById('navLinks');
+    burger.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+    links.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => links.classList.remove('open'));
+    });
+
+    // ── FAQ ──
+    function toggleFaq(el) {
+      const item = el.parentElement;
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    // ── Scroll reveal ──
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
